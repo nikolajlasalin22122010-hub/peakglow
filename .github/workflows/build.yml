@@ -22,7 +22,7 @@ jobs:
       with:
         arguments: build
     - name: Upload Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: PeakGlow
         path: build/libs/PeakGlow-*.jar
